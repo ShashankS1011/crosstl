@@ -34,8 +34,9 @@ jobs:
         run: bash -euo pipefail -c "$COMMAND"
       - name: Format changed files
         run: |
-          git fetch origin main
-          files=$(git diff --name-only --diff-filter=ACM origin/main...HEAD | tr '\n' ' ')
+          git remote add upstream https://github.com/CrossGL/crosstl.git
+          git fetch upstream main
+          files=$(git diff --name-only --diff-filter=ACM upstream/main...HEAD | tr '\n' ' ')
           echo "Changed files: $files"
           if [ -n "$files" ]; then pre-commit run --files $files || true; fi
           git diff --stat
