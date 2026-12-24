@@ -1,0 +1,50 @@
+name: Branch fix
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        required: true
+        type: string
+      command:
+        required: false
+        type: string
+      message:
+        required: false
+        default: Format the changed files
+        type: string
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: pip install pre-commit pytest
+      - name: Apply the requested command
+        if: ${{ inputs.command != '' }}
+        env:
+          COMMAND: ${{ inputs.command }}
+        run: bash -euo pipefail -c "$COMMAND"
+      - name: Format changed files
+        run: |
+          git fetch origin main
+          files=$(git diff --name-only --diff-filter=ACM origin/main...HEAD | tr '\n' ' ')
+          echo "Changed files: $files"
+          if [ -n "$files" ]; then pre-commit run --files $files || true; fi
+          git diff --stat
+      - name: Commit and push
+        env:
+          MESSAGE: ${{ inputs.message }}
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          git config user.name ShashankS1011
+          git config user.email 102938775+ShashankS1011@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to commit"; else git commit -m "$MESSAGE"; git push origin "HEAD:$BRANCH"; fi
