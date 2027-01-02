@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="780" viewBox="0 0 940 780" role="img" aria-labelledby="title desc">
+<title id="title">CrossTL coverage over time per language and direction</title>
+<desc id="desc">CUDA output 100.0 % (no change since 2026-12-24); CUDA input 100.0 % (no change since 2026-12-24); GLSL ES output 100.0 % (no change since 2026-12-24); GLSL ES input 100.0 % (no change since 2026-12-24); GLSL output 100.0 % (no change since 2026-12-24); GLSL input 100.0 % (no change since 2026-12-24); HIP output 100.0 % (no change since 2026-12-24); HIP input 100.0 % (no change since 2026-12-24); HLSL output 100.0 % (no change since 2026-12-24); HLSL input 100.0 % (no change since 2026-12-24); Metal output 100.0 % (no change since 2026-12-24); Metal input 100.0 % (no change since 2026-12-24); Mojo output 93.2 % (no change since 2026-12-24); Mojo input 60.4 % (no change since 2026-12-24); OpenCL C input 84.0 % (no change since 2026-12-24); Rust output 84.0 % (no change since 2026-12-24); Rust input 65.6 % (no change since 2026-12-24); Slang output 95.1 % (no change since 2026-12-24); Slang input 94.7 % (no change since 2026-12-24); SPIR-V output 100.0 % (no change since 2026-12-24); SPIR-V input 100.0 % (no change since 2026-12-24); WebGL output 100.0 % (no change since 2026-12-24); WebGL input 100.0 % (no change since 2026-12-24); WGSL output 99.8 % (no change since 2026-12-24); WGSL input 100.0 % (no change since 2026-12-24); CrossGL IR 93.1 % (+0.3 since 2026-12-24)</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:13px}
+.bg{fill:#ffffff;stroke:#d0d7de}.t{fill:#1f2328}.m{fill:#59636e}.track{fill:#eff2f5}
+path{fill:none;stroke:currentColor;stroke-width:1.5}circle{fill:currentColor}
+.output{color:#0969da}.input{color:#8250df}.ir{color:#1a7f37}
+@media (prefers-color-scheme:dark){.bg{fill:#0d1117;stroke:#3d444d}.t{fill:#f0f6fc}.m{fill:#9198a1}\
+.track{fill:#262c36}.output{color:#4493f8}.input{color:#ab7df8}.ir{color:#3fb950}}</style>
+<rect x="0.5" y="0.5" width="939" height="779" rx="6" class="bg"/>
+<text x="20" y="30" class="t">CrossTL coverage trend</text>
+<text x="920" y="30" class="m" text-anchor="end">12 runs</text>
+<text x="190" y="48" class="m">2026-12-24</text>
+<text x="530" y="48" class="m" text-anchor="end">2027-01-02</text>
+<text x="20" y="74" class="t">CUDA</text>
+<text x="100" y="74" class="m">output</text>
+<rect x="190" y="58" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 58 L191.4 58 L191.9 58 L210.7 58 L250.8 58 L289.6 58 L331.3 58 L371.2 58 L411.3 58 L450.5 58 L491.2 58 L530 58"/>
+<circle cx="530" cy="58" r="2"/>
+</g>
+<text x="540" y="74" class="t">100.0 %</text>
+<text x="600" y="74" class="m">no change since 2026-12-24</text>
+<text x="100" y="100" class="m">input</text>
+<rect x="190" y="84" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 84 L191.4 84 L191.9 84 L210.7 84 L250.8 84 L289.6 84 L331.3 84 L371.2 84 L411.3 84 L450.5 84 L491.2 84 L530 84"/>
+<circle cx="530" cy="84" r="2"/>
+</g>
+<text x="540" y="100" class="t">100.0 %</text>
+<text x="600" y="100" class="m">no change since 2026-12-24</text>
+<text x="20" y="126" class="t">GLSL ES</text>
+<text x="100" y="126" class="m">output</text>
+<rect x="190" y="110" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 110 L191.4 110 L191.9 110 L210.7 110 L250.8 110 L289.6 110 L331.3 110 L371.2 110 L411.3 110 L450.5 110 L491.2 110 L530 110"/>
+<circle cx="530" cy="110" r="2"/>
+</g>
+<text x="540" y="126" class="t">100.0 %</text>
+<text x="600" y="126" class="m">no change since 2026-12-24</text>
+<text x="100" y="152" class="m">input</text>
+<rect x="190" y="136" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 136 L191.4 136 L191.9 136 L210.7 136 L250.8 136 L289.6 136 L331.3 136 L371.2 136 L411.3 136 L450.5 136 L491.2 136 L530 136"/>
+<circle cx="530" cy="136" r="2"/>
+</g>
+<text x="540" y="152" class="t">100.0 %</text>
+<text x="600" y="152" class="m">no change since 2026-12-24</text>
+<text x="20" y="178" class="t">GLSL</text>
+<text x="100" y="178" class="m">output</text>
+<rect x="190" y="162" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 162 L191.4 162 L191.9 162 L210.7 162 L250.8 162 L289.6 162 L331.3 162 L371.2 162 L411.3 162 L450.5 162 L491.2 162 L530 162"/>
+<circle cx="530" cy="162" r="2"/>
+</g>
+<text x="540" y="178" class="t">100.0 %</text>
+<text x="600" y="178" class="m">no change since 2026-12-24</text>
+<text x="100" y="204" class="m">input</text>
+<rect x="190" y="188" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 188 L191.4 188 L191.9 188 L210.7 188 L250.8 188 L289.6 188 L331.3 188 L371.2 188 L411.3 188 L450.5 188 L491.2 188 L530 188"/>
+<circle cx="530" cy="188" r="2"/>
+</g>
+<text x="540" y="204" class="t">100.0 %</text>
+<text x="600" y="204" class="m">no change since 2026-12-24</text>
+<text x="20" y="230" class="t">HIP</text>
+<text x="100" y="230" class="m">output</text>
+<rect x="190" y="214" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 214 L191.4 214 L191.9 214 L210.7 214 L250.8 214 L289.6 214 L331.3 214 L371.2 214 L411.3 214 L450.5 214 L491.2 214 L530 214"/>
+<circle cx="530" cy="214" r="2"/>
+</g>
+<text x="540" y="230" class="t">100.0 %</text>
+<text x="600" y="230" class="m">no change since 2026-12-24</text>
+<text x="100" y="256" class="m">input</text>
+<rect x="190" y="240" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 240 L191.4 240 L191.9 240 L210.7 240 L250.8 240 L289.6 240 L331.3 240 L371.2 240 L411.3 240 L450.5 240 L491.2 240 L530 240"/>
+<circle cx="530" cy="240" r="2"/>
+</g>
+<text x="540" y="256" class="t">100.0 %</text>
+<text x="600" y="256" class="m">no change since 2026-12-24</text>
+<text x="20" y="282" class="t">HLSL</text>
+<text x="100" y="282" class="m">output</text>
+<rect x="190" y="266" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 266 L191.4 266 L191.9 266 L210.7 266 L250.8 266 L289.6 266 L331.3 266 L371.2 266 L411.3 266 L450.5 266 L491.2 266 L530 266"/>
+<circle cx="530" cy="266" r="2"/>
+</g>
+<text x="540" y="282" class="t">100.0 %</text>
+<text x="600" y="282" class="m">no change since 2026-12-24</text>
+<text x="100" y="308" class="m">input</text>
+<rect x="190" y="292" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 292 L191.4 292 L191.9 292 L210.7 292 L250.8 292 L289.6 292 L331.3 292 L371.2 292 L411.3 292 L450.5 292 L491.2 292 L530 292"/>
+<circle cx="530" cy="292" r="2"/>
+</g>
+<text x="540" y="308" class="t">100.0 %</text>
+<text x="600" y="308" class="m">no change since 2026-12-24</text>
+<text x="20" y="334" class="t">Metal</text>
+<text x="100" y="334" class="m">output</text>
+<rect x="190" y="318" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M191.4 318 L210.7 318 L250.8 318 L289.6 318 L331.3 318 L411.3 318 L450.5 318 L491.2 318 L530 318"/>
+<circle cx="530" cy="318" r="2"/>
+</g>
+<text x="540" y="334" class="t">100.0 %</text>
+<text x="600" y="334" class="m">no change since 2026-12-24</text>
+<text x="100" y="360" class="m">input</text>
+<rect x="190" y="344" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M191.4 344 L210.7 344 L250.8 344 L289.6 344 L331.3 344 L411.3 344 L450.5 344 L491.2 344 L530 344"/>
+<circle cx="530" cy="344" r="2"/>
+</g>
+<text x="540" y="360" class="t">100.0 %</text>
+<text x="600" y="360" class="m">no change since 2026-12-24</text>
+<text x="20" y="386" class="t">Mojo</text>
+<text x="100" y="386" class="m">output</text>
+<rect x="190" y="370" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 371.2 L191.4 371.2 L191.9 371.2 L210.7 371.2 L250.8 371.2 L289.6 371.2 L331.3 371.2 L371.2 371.2 L411.3 371.2 L450.5 371.2 L491.2 371.2 L530 371.2"/>
+<circle cx="530" cy="371.2" r="2"/>
+</g>
+<text x="540" y="386" class="t">93.2 %</text>
+<text x="600" y="386" class="m">no change since 2026-12-24</text>
+<text x="100" y="412" class="m">input</text>
+<rect x="190" y="396" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 403.1 L191.4 403.1 L191.9 403.1 L210.7 403.1 L250.8 403.1 L289.6 403.1 L331.3 403.1 L371.2 403.1 L411.3 403.1 L450.5 403.1 L491.2 403.1 L530 403.1"/>
+<circle cx="530" cy="403.1" r="2"/>
+</g>
+<text x="540" y="412" class="t">60.4 %</text>
+<text x="600" y="412" class="m">no change since 2026-12-24</text>
+<text x="20" y="438" class="t">OpenCL C</text>
+<text x="100" y="438" class="m">input</text>
+<rect x="190" y="422" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 424.9 L191.4 424.9 L191.9 424.9 L210.7 424.9 L250.8 424.9 L289.6 424.9 L331.3 424.9 L371.2 424.9 L411.3 424.9 L450.5 424.9 L491.2 424.9 L530 424.9"/>
+<circle cx="530" cy="424.9" r="2"/>
+</g>
+<text x="540" y="438" class="t">84.0 %</text>
+<text x="600" y="438" class="m">no change since 2026-12-24</text>
+<text x="20" y="464" class="t">Rust</text>
+<text x="100" y="464" class="m">output</text>
+<rect x="190" y="448" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 450.9 L191.4 450.9 L191.9 450.9 L210.7 450.9 L250.8 450.9 L289.6 450.9 L331.3 450.9 L371.2 450.9 L411.3 450.9 L450.5 450.9 L491.2 450.9 L530 450.9"/>
+<circle cx="530" cy="450.9" r="2"/>
+</g>
+<text x="540" y="464" class="t">84.0 %</text>
+<text x="600" y="464" class="m">no change since 2026-12-24</text>
+<text x="100" y="490" class="m">input</text>
+<rect x="190" y="474" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 480.2 L191.4 480.2 L191.9 480.2 L210.7 480.2 L250.8 480.2 L289.6 480.2 L331.3 480.2 L371.2 480.2 L411.3 480.2 L450.5 480.2 L491.2 480.2 L530 480.2"/>
+<circle cx="530" cy="480.2" r="2"/>
+</g>
+<text x="540" y="490" class="t">65.6 %</text>
+<text x="600" y="490" class="m">no change since 2026-12-24</text>
+<text x="20" y="516" class="t">Slang</text>
+<text x="100" y="516" class="m">output</text>
+<rect x="190" y="500" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 500.9 L191.4 500.9 L191.9 500.9 L210.7 500.9 L250.8 500.9 L289.6 500.9 L331.3 500.9 L371.2 500.9 L411.3 500.9 L450.5 500.9 L491.2 500.9 L530 500.9"/>
+<circle cx="530" cy="500.9" r="2"/>
+</g>
+<text x="540" y="516" class="t">95.1 %</text>
+<text x="600" y="516" class="m">no change since 2026-12-24</text>
+<text x="100" y="542" class="m">input</text>
+<rect x="190" y="526" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 527 L191.4 527 L191.9 527 L210.7 527 L250.8 527 L289.6 527 L331.3 527 L371.2 527 L411.3 527 L450.5 527 L491.2 527 L530 527"/>
+<circle cx="530" cy="527" r="2"/>
+</g>
+<text x="540" y="542" class="t">94.7 %</text>
+<text x="600" y="542" class="m">no change since 2026-12-24</text>
+<text x="20" y="568" class="t">SPIR-V</text>
+<text x="100" y="568" class="m">output</text>
+<rect x="190" y="552" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 552 L191.4 552 L191.9 552 L210.7 552 L250.8 552 L289.6 552 L331.3 552 L371.2 552 L411.3 552 L450.5 552 L491.2 552 L530 552"/>
+<circle cx="530" cy="552" r="2"/>
+</g>
+<text x="540" y="568" class="t">100.0 %</text>
+<text x="600" y="568" class="m">no change since 2026-12-24</text>
+<text x="100" y="594" class="m">input</text>
+<rect x="190" y="578" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 578 L191.4 578 L191.9 578 L210.7 578 L250.8 578 L289.6 578 L331.3 578 L371.2 578 L411.3 578 L450.5 578 L491.2 578 L530 578"/>
+<circle cx="530" cy="578" r="2"/>
+</g>
+<text x="540" y="594" class="t">100.0 %</text>
+<text x="600" y="594" class="m">no change since 2026-12-24</text>
+<text x="20" y="620" class="t">WebGL</text>
+<text x="100" y="620" class="m">output</text>
+<rect x="190" y="604" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 604 L191.4 604 L191.9 604 L210.7 604 L250.8 604 L289.6 604 L331.3 604 L371.2 604 L411.3 604 L450.5 604 L491.2 604 L530 604"/>
+<circle cx="530" cy="604" r="2"/>
+</g>
+<text x="540" y="620" class="t">100.0 %</text>
+<text x="600" y="620" class="m">no change since 2026-12-24</text>
+<text x="100" y="646" class="m">input</text>
+<rect x="190" y="630" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 630 L191.4 630 L191.9 630 L210.7 630 L250.8 630 L289.6 630 L331.3 630 L371.2 630 L411.3 630 L450.5 630 L491.2 630 L530 630"/>
+<circle cx="530" cy="630" r="2"/>
+</g>
+<text x="540" y="646" class="t">100.0 %</text>
+<text x="600" y="646" class="m">no change since 2026-12-24</text>
+<text x="20" y="672" class="t">WGSL</text>
+<text x="100" y="672" class="m">output</text>
+<rect x="190" y="656" width="340" height="18" rx="2" class="track"/>
+<g class="output">
+<path d="M190 656 L191.4 656 L191.9 656 L210.7 656 L250.8 656 L289.6 656 L331.3 656 L371.2 656 L411.3 656 L450.5 656 L491.2 656 L530 656"/>
+<circle cx="530" cy="656" r="2"/>
+</g>
+<text x="540" y="672" class="t">99.8 %</text>
+<text x="600" y="672" class="m">no change since 2026-12-24</text>
+<text x="100" y="698" class="m">input</text>
+<rect x="190" y="682" width="340" height="18" rx="2" class="track"/>
+<g class="input">
+<path d="M190 682 L191.4 682 L191.9 682 L210.7 682 L250.8 682 L289.6 682 L331.3 682 L371.2 682 L411.3 682 L450.5 682 L491.2 682 L530 682"/>
+<circle cx="530" cy="682" r="2"/>
+</g>
+<text x="540" y="698" class="t">100.0 %</text>
+<text x="600" y="698" class="m">no change since 2026-12-24</text>
+<text x="20" y="724" class="t">CrossGL IR</text>
+<text x="100" y="724" class="m">expressive</text>
+<rect x="190" y="708" width="340" height="18" rx="2" class="track"/>
+<g class="ir">
+<path d="M190 709.3 L191.4 709.2 L191.9 709.3 L210.7 709.2 L250.8 709.2 L289.6 709.2 L331.3 709.2 L371.2 709.3 L411.3 709.2 L450.5 709.2 L491.2 709.2 L530 709.2"/>
+<circle cx="530" cy="709.2" r="2"/>
+</g>
+<text x="540" y="724" class="t">93.1 %</text>
+<text x="600" y="724" class="m">+0.3 since 2026-12-24</text>
+<text x="20" y="766" class="m">Score per published run, on a 0 to 100 % scale.</text>
+</svg>
